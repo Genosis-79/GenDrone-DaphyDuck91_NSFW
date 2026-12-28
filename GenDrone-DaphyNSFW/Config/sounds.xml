@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configs>
+    <append xpath="/Sounds">
+        <SoundDataNode name="gdvoice_daphynsfw_drone_command">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_020" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_055" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_084" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_087" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_088" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_093" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_legacy_wakeup_06" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_command_legacy_command_05" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_empty">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_empty_legacy_empty_01" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_empty_legacy_empty_02" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_empty_legacy_empty_04" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_enemy_sense">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_enemy_sense_072" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_enemy_sense_085" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_enemy_sense_094" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_enemy_sense_legacy_enemy_sense_10" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_enemy_engauge">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_enemy_engauge_legacy_enemy_engauge_01" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_enemy_engauge_legacy_enemy_engauge_06" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_enemy_engauge_reg40" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_greeting">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_greeting_002" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_greeting_078" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_greeting_080" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_greeting_099" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_greeting_129" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_greeting_144" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_greeting_legacy_greeting_03" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_heal">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_058" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_062" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_065" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_067" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_068" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_069" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_079" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_082" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_114" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_legacy_command_13" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_heal_legacy_heal_02" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_other">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_other_046" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_other_reg109" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_other_reg36" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_shutdown">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_shutdown_089" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_shutdown_legacy_shutdown_01" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_shutdown_reg142" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_take">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_take_077" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_take_083" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_take_legacy_take_05" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_take_legacy_command_11" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_take_legacy_take_07" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_take_legacy_take_11" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_take_legacy_take_01" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_takefail">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_takefail_092" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_takefail_fwb069" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_takefail_legacy_takefail_06" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_wakeup">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_024" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_086" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_097" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_098" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_128" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_legacy_wakeup_11" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_legacy_wakeup_05" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_legacy_wakeup_01" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_wakeup_legacy_command_08" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_attack">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_attack_146" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_attack_reg143" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_attack_reg39" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_attack_stun">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_attack_stun_063" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_attack_stun_066" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_attack_stun_095" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_daphynsfw_drone_storage">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_001" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_004" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_011" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_016" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_017" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_018" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_019" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_047" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_064" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_070" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_071" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_073" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_074" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_075" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_076" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_081" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_090" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_091" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_096" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_147" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_153" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_161" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_legacy_heal_07" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_legacy_heal_11" />
+            <AudioClip ClipName="#@modfolder:Resources/DaphyNSFWSounds.unity3d?daphy_nsfw_drone_storage_legacy_heal_16" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+    </append>
+</configs>

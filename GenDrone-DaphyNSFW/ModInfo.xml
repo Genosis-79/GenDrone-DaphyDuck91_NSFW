@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xml>
+    <Name value="GenDroneDaphyNSFW" />
+    <DisplayName value="GenDrone - DaphyDuck91 (NSFW)" />
+    <Description value="DaphyDuck91 (NSFW) personality disc with adult language and suggestive dialogue. Requires GenDrone Core." />
+    <Author value="Genosis" />
+    <Version value="1.0.0" />
+    <SkipWithAntiCheat value="true" />
+</xml>
